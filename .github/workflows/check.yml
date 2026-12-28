@@ -9,20 +9,21 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v6
 
-      - name: Setup bun
-        uses: oven-sh/setup-bun@v2
+      # Node, pnpm and Bun at the versions pinned in the repo
+      - name: Setup tools
+        uses: jdx/mise-action@v5
 
       - name: Install dependencies
-        run: bun install
+        run: pnpm install --frozen-lockfile
 
       - name: Check typescript
-        run: bun run ts
+        run: pnpm run ts
 
       - name: Check linter
-        run: bun run lint
+        run: pnpm run lint
 
       - name: Check tests
-        run: bun run test
+        run: pnpm run test
 
       - name: Check build
-        run: bun run build
+        run: pnpm run build
