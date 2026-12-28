@@ -33,7 +33,7 @@ Always run these commands in order before considering any task complete:
 
 ## Tech Stack & Tools
 
-- **Runtime**: Bun (>= 1.2.17) - script and test runner. `package.json` declares `packageManager: pnpm@10.33.0` and the lockfile is `pnpm-lock.yaml`; CI (`.github/workflows/check.yml`) and the git hooks run `bun install` / `bun run ...`
+- **Runtime**: Bun (>= 1.2.17) - script and test runner. `package.json` declares `packageManager: pnpm@12.30.1` and the lockfile is `pnpm-lock.yaml`; CI (`.github/workflows/check.yml`) and the git hooks run `bun install` / `bun run ...`
 - **Language**: TypeScript 5+ with strict mode enabled
 - **Build**: zshy - custom bundler (dual ESM/CJS output)
 - **Linting & Formatting**: Biome (`biome.json` extends `@nivalis/biome-config`)
