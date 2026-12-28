@@ -25,7 +25,7 @@ jobs:
       - name: Setup bun
         uses: oven-sh/setup-bun@v2
 
-      - uses: pnpm/action-setup@v4
+      - uses: pnpm/action-setup@v6
       - run: pnpm install --frozen-lockfile
 
       - name: Check typescript
