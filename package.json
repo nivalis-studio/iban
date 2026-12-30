@@ -26,10 +26,10 @@
 		"ts": "tsc --noEmit --incremental"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.4.10",
+		"@biomejs/biome": "2.6.12",
 		"@commitlint/cli": "20.5.0",
 		"@commitlint/config-conventional": "20.5.0",
-		"@nivalis/biome-config": "2.4.10",
+		"@nivalis/biome-config": "github:nivalis-studio/biome-config#3444642ef77f56bcc7ace84e9e46ac98f644dae0",
 		"@total-typescript/ts-reset": "0.6.1",
 		"@types/bun": "1.3.11",
 		"@types/node": "24.1.0",
@@ -39,7 +39,9 @@
 		"zshy": "0.7.0"
 	},
 	"zshy": "./src/index.ts",
-	"files": ["dist"],
+	"files": [
+		"dist"
+	],
 	"main": "./dist/index.cjs",
 	"module": "./dist/index.js",
 	"types": "./dist/index.d.cts",

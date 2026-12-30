@@ -49,8 +49,7 @@ export type ValidationError =
   | 'mod97_failure';
 
 export type ValidationResult =
-  | { ok: true }
-  | { ok: false; error: ValidationError };
+  { ok: true } | { ok: false; error: ValidationError };
 
 /**
  * Convert an IBAN to its electronic format.
@@ -86,6 +85,7 @@ export const validate = (iban: string): ValidationResult => {
   }
 
   let ibanFormatted: string;
+
   try {
     // Only throws for inputs shorter or longer than the allowed IBAN lengths.
     ibanFormatted = validateAndFormat(iban, true);

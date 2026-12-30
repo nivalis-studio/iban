@@ -1,9 +1,12 @@
 {
-	"$schema": "https://biomejs.dev/schemas/2.4.10/schema.json",
+	"$schema": "https://biomejs.dev/schemas/2.6.12/schema.json",
 	"extends": ["@nivalis/biome-config"],
 	"linter": {
 		"rules": {
-			"style": { "noMagicNumbers": "off" }
+			"style": {
+				"noMagicNumbers": "off",
+				"noRestrictedImports": "off"
+			}
 		}
 	}
 }

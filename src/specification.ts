@@ -104,6 +104,7 @@ const iso7064Mod9710 = (iban: string): number => {
 
   while (remainder.length > 2) {
     const block = remainder.slice(0, 9);
+
     remainder = `${Number.parseInt(block, 10) % 97}${remainder.slice(block.length)}`;
   }
 
